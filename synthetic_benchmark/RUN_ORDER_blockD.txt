@@ -1,0 +1,9 @@
+Block D run order (all from  ...\sandalwood_unet_mst\sandalwood-unet-ert\synthetic_benchmark ,  conda env swmst)
+
+0. pip install shap
+1. python blockD1_stats.py            (2 min)   Wilson / Beta-Binomial / power analysis        -> blockB_results\D1_stats.json
+2. python blockD2_shap.py             (5 min)   SHAP for XGBoost (+LightGBM if installed)       -> D2_shap.json, D2_shap_bar.png, D2_shap_beeswarm.png
+3. python runD4_generate.py           (1-1.5 h) six finite-element sets (rg_*.npz); leave running; can run in parallel with step 4
+4. python blockD3_bottleneck.py       (60-80 min) PCA + bottleneck widths 2..64               -> D3_bottleneck.json
+5. python blockD4_realism.py          (3-4 h, restartable)  realism ablation, 7 variants x 3 seeds -> D4_realism.json, D4_predictions.npz
+6. python blockD5_localisation.py     (10 min)  off-centre detection, same-diameter pairs, uncertainty -> D5_localisation.json, D5_pairs.png, D5_uncertainty.png

@@ -1,0 +1,12 @@
+numpy>=2.0
+scipy>=1.13
+torch>=2.3
+pygimli==1.6.1
+matplotlib>=3.8
+pandas>=2.2
+scikit-image>=0.24
+openpyxl>=3.1
+Pillow>=10
+shap>=0.45
+xgboost>=2.0
+lightgbm>=4.3

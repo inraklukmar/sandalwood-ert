@@ -1,0 +1,31 @@
+# ---- REAL-LOG DATA: protected species, NEVER publish ----
+real_log_analysis/gt.xlsx
+real_log_analysis/per_log.csv
+real_log_analysis/results.json
+real_log_analysis/results.jsonl
+real_log_analysis/out/
+synthetic_benchmark/real_inputs.npz
+blockB_results/
+*.xlsx
+*.xls
+# ---- anything per-log or derived from real logs ----
+*real*.npz
+*real*.json
+*_predictions.npz
+# ---- regenerable synthetic data and caches ----
+synthetic_benchmark/*.npz
+synthetic_benchmark/*.npy
+synthetic_benchmark/*.log
+synthetic_benchmark/*.log.err
+synthetic_benchmark/*.done
+__pycache__/
+*.pyc
+*.zip
+# ---- weights: keep only the main synthetic-trained models ----
+*.pt
+!synthetic_benchmark/sw_unet.pt
+!synthetic_benchmark/sw_unet_noskip.pt
+!synthetic_benchmark/sw_unet_retrained.pt
+!synthetic_benchmark/sw_unet_noskip_retrained.pt
+# keep the scheme file
+!synthetic_benchmark/canonical_scheme.json

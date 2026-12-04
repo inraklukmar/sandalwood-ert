@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the associated article."
+title: "Sandalwood ERT: synthetic-to-real heartwood estimation (code)"
+type: software
+license: MIT
+authors:
+  - family-names: Kulkarni
+    given-names: Ramachandra
+    affiliation: "Manipal Institute of Technology, Manipal Academy of Higher Education"
+  - family-names: Kalnoor
+    given-names: Gauri
+    affiliation: "Manipal Institute of Technology, Manipal Academy of Higher Education"
+  - family-names: Murthy
+    given-names: Y. V. Srinivasa
+    affiliation: "Manipal Institute of Technology, Manipal Academy of Higher Education"
+  - family-names: "Kumar A. N."
+    given-names: Arun
+    affiliation: "ICFRE-Institute of Wood Science and Technology"
+  - family-names: Cenkeramaddi
+    given-names: Linga Reddy
+    affiliation: "University of Agder"
+  - family-names: Manjunatha
+    given-names: L.
+    affiliation: "ICFRE-Institute of Wood Science and Technology"
+keywords: [electrical resistivity tomography, sandalwood, U-Net, heartwood, non-destructive testing]
+repository-code: "https://github.com/REPLACE_USER/sandalwood-ert"

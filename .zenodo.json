@@ -1,0 +1,15 @@
+{
+ "title": "Sandalwood ERT: synthetic-to-real heartwood estimation (code)",
+ "upload_type": "software",
+ "description": "Forward model, U-Net, classical ring inversion, feature-based models, training, evaluation, realism, SHAP and localization scripts accompanying studies of resistivity tomography of Indian sandalwood (Santalum album L.). Real-log data are withheld because the species is protected.",
+ "creators": [
+  {"name": "Kulkarni, Ramachandra", "affiliation": "Manipal Institute of Technology, Manipal Academy of Higher Education"},
+  {"name": "Kalnoor, Gauri", "affiliation": "Manipal Institute of Technology, Manipal Academy of Higher Education"},
+  {"name": "Murthy, Y. V. Srinivasa", "affiliation": "Manipal Institute of Technology, Manipal Academy of Higher Education"},
+  {"name": "Kumar A. N., Arun", "affiliation": "ICFRE-Institute of Wood Science and Technology"},
+  {"name": "Cenkeramaddi, Linga Reddy", "affiliation": "University of Agder"},
+  {"name": "Manjunatha, L.", "affiliation": "ICFRE-Institute of Wood Science and Technology"}
+ ],
+ "license": "mit",
+ "keywords": ["electrical resistivity tomography", "sandalwood", "U-Net", "heartwood", "non-destructive testing"]
+}

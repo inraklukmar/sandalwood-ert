@@ -1,0 +1,16 @@
+ONE-TIME SETUP (about 10 minutes)
+1. github.com -> New repository -> name: sandalwood-ert -> Private for now -> no README/licence (we have them).
+2. Open a terminal in the sandalwood-unet-ert folder and run:
+     git init
+     git add .
+     git status        <-- CHECK: no gt.xlsx, per_log.csv, results.json*, out/, blockB_results, *.xlsx must appear
+     git commit -m "Code release for sandalwood ERT studies"
+     git branch -M main
+     git remote add origin https://github.com/YOUR_USER/sandalwood-ert.git
+     git push -u origin main
+3. Replace REPLACE_USER in CITATION.cff, commit, push.
+4. Make the repo Public (Settings -> Danger zone).
+5. zenodo.org -> log in with GitHub -> Account -> GitHub -> switch ON for sandalwood-ert.
+6. GitHub -> Releases -> Draft new release -> tag v1.1.0 -> Publish.
+   Zenodo archives it automatically and issues the DOI. Copy the "all versions" DOI.
+EVERY LATER PAPER: edit code, git commit, git push, publish a new Release. Nothing else.
